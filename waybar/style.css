@@ -1,0 +1,68 @@
+@import "colors.css";
+
+* {
+    all: unset;
+    font-family: "Rubik", "JetBrainsMono Nerd Font Propo", "Noto Sans CJK JP", "Noto Sans CJK KR";
+    /* Xóa cái letter-spacing âm đi cho chữ nó giãn ra tự nhiên */
+}
+
+/* Đây là cái dải nền dài bao quanh tất cả */
+.modules-center {
+    background-color: @bg1;
+    border-radius: 99px;
+    padding: 2px 12px; /* Tạo khoảng trống ở 2 đầu thanh kẹo */
+    letter-spacing: -0.9px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+
+}
+
+
+/* Đây là cách để tách các chữ ra mà vẫn nằm chung trên một nền */
+#clock {
+    font-weight: 500;
+    padding: 0 10px;
+}
+#workspaces {
+    background-color: @bg2;
+    padding: 2px 4px;
+    margin: 2px 0;
+    border-radius: 99px
+}
+#pulseaudio, 
+#network, 
+#battery {
+    padding: 0 15px;
+    background-color: @bg1;
+}
+
+/* Riêng phần workspaces, nếu muốn các con số 1 2 3 tách nhau */
+#workspaces button {
+    padding: 2px 4px; 
+    background-color: @bg3;
+    border-radius: 99px;
+    margin: 0 2px;
+    transition: all 300ms ease-in-out;
+    padding: 2px 4px;
+    min-width: 7px;
+}
+
+#workspaces button.active {
+    background-color: @green; /* Hoặc @red tùy m, để biết đang ở workspace nào */
+    min-width: 1.5rem;
+    color: @bg1;
+    font-weight: 500;
+}
+
+#workspaces button.empty {
+    color: @grey0;
+}
+
+#disk {
+    padding: 0 15px;
+    color: @white;
+    font-weight: 500;
+    background-color: @green;
+    border-radius: 99px;
+    margin: 2 4px
+}
